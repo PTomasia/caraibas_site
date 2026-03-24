@@ -1,0 +1,17 @@
+{
+  "name": "Caraíbas Consultoria em Licitação",
+  "short_name": "Caraíbas",
+  "description": "Consultoria em licitação para empresas que querem começar a vender para o governo com segurança.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F0E7",
+  "theme_color": "#183C34",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
