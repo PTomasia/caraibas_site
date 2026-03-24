@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#102b26"/>
+      <stop offset="1" stop-color="#1d433a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="15%" r="50%">
+      <stop offset="0" stop-color="rgba(181,154,103,.55)"/>
+      <stop offset="1" stop-color="rgba(181,154,103,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g opacity=".85">
+    <rect x="72" y="72" width="170" height="170" rx="40" fill="none" stroke="#B59A67" stroke-width="4"/>
+    <path d="M190 110c-11-8-22-12-35-12-30 0-55 25-55 56s25 56 55 56c13 0 24-4 35-12" fill="none" stroke="#F4F0E7" stroke-width="12" stroke-linecap="round"/>
+    <path d="M177 124c-7-5-13-7-22-7-20 0-36 16-36 37s16 37 36 37c9 0 15-2 22-7" fill="none" stroke="#B59A67" stroke-width="7" stroke-linecap="round"/>
+    <path d="M212 103v101" stroke="#B59A67" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="72" y="350" fill="#F4F0E7" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700">CARAÍBAS</text>
+  <text x="72" y="410" fill="#D3C5A4" font-family="Arial, sans-serif" font-size="28" letter-spacing="3">CONSULTORIA EM LICITAÇÃO</text>
+  <text x="72" y="500" fill="#F4F0E7" font-family="Arial, sans-serif" font-size="50" font-weight="700">Rigor, estratégia e confiança</text>
+  <text x="72" y="556" fill="#d8e0dd" font-family="Arial, sans-serif" font-size="33">para empresas que querem começar a vender para o governo.</text>
+</svg>
